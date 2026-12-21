@@ -1,0 +1,10 @@
+name: ara3509
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Aperture & Depth of Field Practice Coach — plans a gentle practice routine for aperture studies: sessions, frames, review time and a 4-week goal (ARA 3509, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3509:
+    main: src/main.cr
